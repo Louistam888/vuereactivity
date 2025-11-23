@@ -12,10 +12,3 @@ import Main from "./components/Main.vue";
 
 <style scoped></style>
 
-<!-- <script setup></script>
-
-<template>
-
-</template>
-
-<style scoped></style> -->
